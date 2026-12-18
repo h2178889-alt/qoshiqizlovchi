@@ -1,0 +1,6 @@
+{
+  "name": "QO'SHIQ IZLOVCHI",
+  "description": "Video, audio, havola yoki so'zlar orqali qo'shiqni toping va jonli tarjima qiling.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
